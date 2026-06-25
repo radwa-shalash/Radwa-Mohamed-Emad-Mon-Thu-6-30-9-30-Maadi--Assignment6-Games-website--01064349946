@@ -1,0 +1,604 @@
+body::selection {
+  background-color: rgb(203, 254, 28);
+  color: rgb(0, 0, 0);
+}
+.text-yellow {
+  color: rgb(203, 254, 28);
+}
+.text-gray {
+  color: rgb(143, 151, 164);
+}
+.btn-outline-yellow {
+  border-color: rgb(203, 254, 28);
+  color: rgb(203, 254, 28);
+  background-color: transparent;
+}
+.bg-yellow {
+  background-color: rgb(203, 254, 28);
+}
+.bg-yellow-gradient {
+  background: linear-gradient(
+    90deg,
+    rgb(216, 255, 26) 0%,
+    rgb(125, 240, 63) 50%,
+    rgb(0, 230, 118) 100%
+  );
+}
+.border-yellow {
+  border: 5px solid rgb(203, 254, 29);
+  border-radius: 20px;
+}
+.bg-shadow {
+  background-image: linear-gradient(transparent 5%, rgb(0, 0, 0, 0.5));
+}
+
+.pt-sections {
+  padding-top: 9.375rem;
+}
+.fs-12 {
+  font-size: 0.75rem;
+}
+.fs-14 {
+  font-size: 0.875rem;
+}
+.fs-18 {
+  font-size: 1.125rem;
+}
+.width-auto {
+  width: 100%;
+}
+.width-45 {
+  width: 45%;
+}
+.bg-gray {
+  background-color: rgb(26, 26, 26);
+}
+.bg-light-gray {
+  background-color: rgb(54, 65, 83);
+}
+
+.ffamily-days {
+  font-family: "Days One", sans-serif;
+}
+.ffamily-chakra {
+  font-family: "Chakra Petch", sans-serif;
+}
+
+/* nav section */
+nav,
+.hero,
+.latest-games {
+  font-family: "Chakra Petch", sans-serif;
+}
+nav .navbar-brand:hover {
+  color: rgb(203, 254, 28);
+  cursor: auto;
+}
+nav .navbar-toggler {
+  border: none;
+}
+nav .navbar-nav .nav-link.active {
+  color: rgb(203, 254, 28);
+}
+nav .nav-link {
+  color: rgb(209, 213, 220);
+}
+nav .nav-link:hover {
+  color: rgb(203, 254, 28);
+}
+nav .btn {
+  position: relative;
+  overflow: hidden;
+}
+nav .btn::before {
+  content: "";
+  width: 100%;
+  height: 100%;
+  background-image: linear-gradient(
+    45deg,
+    rgba(255, 255, 255, 0.56),
+    rgba(255, 255, 255, 0.266)
+  );
+  position: absolute;
+  right: 100%;
+  top: 0;
+  transition: transform 0.5s;
+}
+nav .btn:hover::before {
+  transform: translate(200%);
+}
+nav .btn:hover {
+  color: rgb(0, 0, 0);
+  background-color: rgb(164, 206, 26);
+  border-color: none;
+}
+
+/* hero section */
+.hero {
+  background-image:
+    linear-gradient(rgb(0, 0, 0, 0.9)), url(../images/hero-bg.jpg);
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.hero h1 {
+  font-family: "Days One", sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.hero .btn {
+  position: relative;
+  overflow: hidden;
+}
+.hero .btn::before {
+  content: "";
+  width: 100%;
+  height: 100%;
+  background-image: linear-gradient(
+    45deg,
+    rgba(255, 255, 255, 0.56),
+    rgba(255, 255, 255, 0.266)
+  );
+  position: absolute;
+  right: 100%;
+  top: 0;
+  transition: transform 0.5s;
+}
+.hero .btn:hover::before {
+  transform: translate(200%);
+}
+.hero .btn:hover {
+  color: rgb(0, 0, 0);
+  background-color: rgb(164, 206, 26);
+  border-color: none;
+}
+
+/* latest games section */
+.latest-games h2 {
+  font-family: "Days One", sans-serif;
+  font-size: 1.625rem;
+  font-weight: 700;
+}
+
+.latest-games p {
+  position: relative;
+}
+.latest-games p::before {
+  content: "";
+  width: 4.375rem;
+  height: 0.1875rem;
+  background-image: linear-gradient(
+    -45deg,
+    rgb(203, 254, 28) 30%,
+    rgb(37, 47, 20)
+  );
+  position: absolute;
+  top: 50%;
+  left: 40%;
+}
+.latest-games p::after {
+  content: "";
+  width: 4.375rem;
+  height: 0.1875rem;
+  background-image: linear-gradient(
+    45deg,
+    rgb(203, 254, 28) 30%,
+    rgb(37, 47, 20)
+  );
+  position: absolute;
+  top: 50%;
+  right: 40%;
+}
+
+.latest-games .bg-overlay {
+  background-image: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0) 50%,
+    rgba(203, 254, 29, 0.5) 100%
+  );
+  opacity: 0;
+  transition: all 0.5s;
+}
+
+.latest-games .first-move {
+  transform: translateY(-150%);
+  transition: transform 0.5s;
+}
+.latest-games .second-move {
+  transform: translateY(1400%);
+  transition: transform 0.5s;
+}
+
+.latest-games .over-lay img {
+  transition: transform 0.5s;
+}
+
+.latest-games .over-lay:hover img {
+  transform: scale(0.075rem);
+  border-radius: 1.25rem;
+}
+
+.latest-games .over-lay:hover .bg-overlay {
+  cursor: pointer;
+  border: 0.1875px solid rgb(203, 254, 28);
+  opacity: 1;
+}
+
+.latest-games .over-lay:hover .first-move {
+  transform: translateY(100%);
+}
+.latest-games .over-lay:hover .second-move {
+  transform: translateY(1200%);
+}
+
+.latest-games .carousel-control-next,
+.carousel-control-prev {
+  position: static;
+  width: auto;
+}
+
+.latest-games .btn:hover {
+  color: rgb(0, 0, 0);
+  background-color: rgb(164, 206, 26);
+  border-color: none;
+}
+.latest-games .arrow {
+  border: 2px solid rgb(144, 146, 148);
+}
+.latest-games .arrow:hover {
+  color: rgb(164, 206, 26);
+  border-color: rgb(164, 206, 26);
+}
+
+/* what we do section */
+
+.what-we-do header h2 {
+  font-family: "Days One", sans-serif;
+  font-size: 1.3125rem;
+  font-weight: 700;
+}
+
+.what-we-do header .hp-1 {
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.what-we-do header .hp-2 {
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 1.3125rem;
+  font-weight: 700;
+}
+.what-we-do header .hp-1 {
+  position: relative;
+}
+.what-we-do header .hp-1::before {
+  content: "";
+  width: 4.375rem;
+  height: 0.1875rem;
+  background-image: linear-gradient(
+    -45deg,
+    rgb(203, 254, 28) 30%,
+    rgb(37, 47, 20)
+  );
+  position: absolute;
+  top: 50%;
+  left: 40%;
+}
+.what-we-do header .hp-1::after {
+  content: "";
+  width: 4.375rem;
+  height: 0.1875rem;
+  background-image: linear-gradient(
+    45deg,
+    rgb(203, 254, 28) 30%,
+    rgb(37, 47, 20)
+  );
+  position: absolute;
+  top: 50%;
+  right: 40%;
+}
+.what-we-do .items {
+  border: 1px solid rgb(134, 141, 154);
+  transition: border-color 0.5s;
+  font-family: "Chakra Petch", sans-serif;
+}
+.what-we-do .items .border-top-yellow {
+  border: 15px solid rgb(203, 254, 28);
+  border-right-color: transparent;
+  border-bottom-color: transparent;
+  transition: transform 0.2s;
+}
+.what-we-do .items .border-bottom-yellow {
+  border: 15px solid rgb(203, 254, 28);
+  border-left-color: transparent;
+  border-top-color: transparent;
+  transition: transform 0.2s;
+}
+.what-we-do .items:hover {
+  border-color: rgb(203, 254, 28);
+}
+.what-we-do .items .bg-i {
+  background-color: rgb(33, 37, 41);
+  transition: background-color 0.2s;
+}
+.what-we-do .items:hover .bg-i {
+  background-color: rgb(203, 254, 28);
+}
+.what-we-do .items:hover .border-top-yellow {
+  transform: translate(140%, 40%);
+}
+.what-we-do .items:hover .border-bottom-yellow {
+  transform: translate(-140%, -40%);
+}
+.what-we-do .items i {
+  transition: color 0.2s;
+}
+.what-we-do .items:hover i {
+  color: rgb(0, 0, 0);
+}
+.what-we-do .div-img {
+  height: 82%;
+}
+
+/* sponsors section */
+
+/* team members section */
+
+.team-members header h2 {
+  font-family: "Days One", sans-serif;
+  font-size: 2.8125rem;
+  font-weight: 700;
+}
+.team-members header .hp-1 {
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.team-members header .hp-2 {
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 1.125rem;
+  font-weight: 400;
+}
+.team-members header .hp-1 {
+  position: relative;
+}
+.team-members header .hp-1::before {
+  content: "";
+  width: 4.375rem;
+  height: 0.1875rem;
+  background-image: linear-gradient(
+    -45deg,
+    rgb(203, 254, 28) 30%,
+    rgb(37, 47, 20)
+  );
+  position: absolute;
+  top: 50%;
+  left: 40%;
+}
+.team-members header .hp-1::after {
+  content: "";
+  width: 4.375rem;
+  height: 0.1875rem;
+  background-image: linear-gradient(
+    45deg,
+    rgb(203, 254, 28) 30%,
+    rgb(37, 47, 20)
+  );
+  position: absolute;
+  top: 50%;
+  right: 40%;
+}
+.team-members .bg-overlay {
+  backdrop-filter: grayscale(100%);
+
+  transition: all 0.5s;
+}
+.team-members .bg-overlay:hover {
+  cursor: pointer;
+  transform: translatey(-100%);
+}
+
+.team-members .mh-1 {
+  font-family: "Days One", sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.team-members .mpar-1,
+.team-members .mpar-2,
+.team-members .msp-1 {
+  font-family: "Chakra Petch", sans-serif;
+}
+.team-members .msp-1 {
+  display: inline-block;
+  transform: translate(230%, -220%) rotate(90deg);
+}
+.team-members .msp-2 {
+  display: inline-block;
+  transform: translate(450%, -180%) rotate(90deg);
+}
+.team-members .msp-5 {
+  display: inline-block;
+  transform: translate(350%, -180%) rotate(90deg);
+}
+.team-members .msp-6 {
+  display: inline-block;
+  transform: translate(270%, -180%) rotate(90deg);
+}
+
+/* contact us section */
+
+.contact-us header h2 {
+  font-family: "Days One", sans-serif;
+  font-size: 2.8125rem;
+  font-weight: 700;
+}
+.contact-us header .hp-1 {
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.contact-us header .hp-2 {
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 1.125rem;
+  font-weight: 400;
+}
+.contact-us header .hp-1 {
+  position: relative;
+}
+.contact-us header .hp-1::before {
+  content: "";
+  width: 4.375rem;
+  height: 0.1875rem;
+  background-image: linear-gradient(
+    -45deg,
+    rgb(203, 254, 28) 30%,
+    rgb(37, 47, 20)
+  );
+  position: absolute;
+  top: 50%;
+  left: 40%;
+}
+.contact-us header .hp-1::after {
+  content: "";
+  width: 4.375rem;
+  height: 0.1875rem;
+  background-image: linear-gradient(
+    45deg,
+    rgb(203, 254, 28) 30%,
+    rgb(37, 47, 20)
+  );
+  position: absolute;
+  top: 50%;
+  right: 40%;
+}
+
+.contact-us .social-icons i {
+  background-color: rgb(0, 0, 0);
+}
+.contact-us .social-icons i:hover {
+  cursor: pointer;
+  background-color: rgb(38, 59, 31);
+}
+
+.contact-us .btn {
+  position: relative;
+  overflow: hidden;
+}
+.contact-us .btn::before {
+  content: "";
+  width: 100%;
+  height: 100%;
+  background-image: linear-gradient(
+    45deg,
+    rgba(255, 255, 255, 0.56),
+    rgba(255, 255, 255, 0.266)
+  );
+  position: absolute;
+  right: 100%;
+  top: 0;
+  transition: transform 0.5s;
+}
+.contact-us .btn:hover::before {
+  transform: translate(200%);
+}
+.contact-us .btn:hover {
+  color: rgb(0, 0, 0);
+  background-color: rgb(164, 206, 26);
+  border-color: none;
+}
+
+/* footer sesction */
+.footer-section .text-footer-color {
+  color: rgb(128, 128, 128);
+}
+
+.footer-section .footer-icons a:hover {
+  color: rgb(203, 254, 28);
+}
+.footer-section ul {
+  list-style: none;
+}
+.footer-section ul li a:hover {
+  color: rgb(203, 254, 28);
+}
+
+/* responsive web page */
+@media (min-width: 640px) {
+  /* hero section */
+  .hero h1 {
+    font-size: 2.8125rem;
+  }
+  .width-auto {
+    width: auto;
+  }
+  /* latest games section */
+  .latest-games h2 {
+    font-size: 2.125rem;
+  }
+}
+
+@media (min-width: 768px) {
+  /* latest games section */
+  .latest-games h2 {
+    font-size: 3rem;
+  }
+  /* what we do section */
+  .what-we-do header h2 {
+    font-size: 2.25rem;
+  }
+
+  .what-we-do header .hp-2 {
+    font-size: 2.25rem;
+  }
+  /* team members section */
+
+  .team-members header .hp-2 {
+    font-size: 1.25rem;
+  }
+
+  /* contact-us section */
+
+  .contact-us header .hp-2 {
+    font-size: 1.25rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  /* hero section */
+  .hero h1 {
+    font-size: 3.75rem;
+  }
+
+  /* what we do section */
+  .what-we-do header h2 {
+    font-size: 3rem;
+  }
+
+  .what-we-do header .hp-2 {
+    font-size: 3rem;
+  }
+  /* team members section */
+  .team-members header h2 {
+    font-size: 3rem;
+  }
+
+  .team-members header .hp-2 {
+    font-size: 1.25rem;
+  }
+
+  /* contact us section */
+  .contact-us header h2 {
+    font-size: 3rem;
+  }
+
+  .contact-us header .hp-2 {
+    font-size: 1.25rem;
+  }
+}
+@media (min-width: 1280px) {
+}
+@media (min-width: 1536px) {
+}
